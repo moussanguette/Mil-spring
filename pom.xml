@@ -74,6 +74,20 @@
 		    <artifactId>hibernate-community-dialects</artifactId>
 		    <version>7.3.2.Final</version>
 		</dependency>
+		
+		<!-- Source: https://mvnrepository.com/artifact/org.springframework.boot/spring-boot-starter-data-rest -->
+		<dependency>
+		    <groupId>org.springframework.boot</groupId>
+		    <artifactId>spring-boot-starter-data-rest</artifactId>
+		    <version>4.1.0-M4</version>
+		    <scope>compile</scope>
+		</dependency>
+		
+		<dependency>
+		    <groupId>org.projectlombok</groupId>
+		    <artifactId>lombok</artifactId>
+		    <optional>true</optional>
+		</dependency>
 
 	</dependencies>
 
